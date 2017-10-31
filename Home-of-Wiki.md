@@ -1,9 +1,9 @@
 ## Welcome to the testrepo wiki!
 ******
 
-This is first attempt to do some WIKI work:
+### This is first attempt to do some WIKI work:
 
- 1. There is a choice: where to place most of state observation/reward estimation and prepossessing such as
+ 1. **There is a choice**: where to place most of state observation/reward estimation and prepossessing such as
     featurization, normalization, frame skipping and all other -zation: either to hide it inside environment or to do it
     inside RL algorytm?
     - E.g. while state feature estimators are commonly parts of RL algorithms, reward estimation is often taken
@@ -16,7 +16,7 @@ This is first attempt to do some WIKI work:
     - To mention, it seems reasonable to pass all preprocessing work to server, since it can be done asynchronously
     with agent own computations and thus somehow speed up training.
 
- 2. [state matrix], returned by Environment by default is 2d [n,m] numpy array of floats,
+ 2. **[state matrix]**, returned by Environment by default is 2d [n,m] numpy array of floats,
     where n - number of Backtrader Datafeed values: v[-n], v[-n+1], v[-n+2],...,v[0],
     i.e. from n steps back to present step, and every v[i] is itself a vector of m features
     (open, close,...,volume,..., mov.avg., etc.).
